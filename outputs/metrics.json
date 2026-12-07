@@ -1,0 +1,619 @@
+{
+  "holdout_sep_oct": {
+    "train_window": "2025-01-01 to 2025-08-31",
+    "test_window": "2025-09-01 to 2025-10-31",
+    "test_rows": 9523,
+    "label_errors_in_test": 144,
+    "novel_regime_rows": 0,
+    "model_info": {
+      "train_rows": 38477,
+      "outliers_removed": 533,
+      "outlier_share": 0.0139,
+      "sigma1": 0.041,
+      "trees": {
+        "outlier_model": 221,
+        "stage1": 468,
+        "stage2": 50
+      }
+    },
+    "models": {
+      "Baseline A: lane x equipment median rate/mile": {
+        "all_rows": {
+          "n": 9523,
+          "mae": 152.46,
+          "mape_pct": 6.663,
+          "rmse": 674.22
+        },
+        "clean_rows": {
+          "n": 9379,
+          "mae": 96.76,
+          "mape_pct": 4.172,
+          "rmse": 228.08
+        },
+        "clean_month_09": {
+          "n": 4606,
+          "mae": 97.65,
+          "mape_pct": 4.144,
+          "rmse": 231.26
+        },
+        "clean_month_10": {
+          "n": 4773,
+          "mae": 95.91,
+          "mape_pct": 4.198,
+          "rmse": 224.96
+        }
+      },
+      "Baseline B: quote_signal x distance": {
+        "all_rows": {
+          "n": 9523,
+          "mae": 246.02,
+          "mape_pct": 12.11,
+          "rmse": 711.8
+        },
+        "clean_rows": {
+          "n": 9379,
+          "mae": 192.37,
+          "mape_pct": 9.866,
+          "rmse": 344.31
+        },
+        "clean_month_09": {
+          "n": 4606,
+          "mae": 20.18,
+          "mape_pct": 0.814,
+          "rmse": 29.91
+        },
+        "clean_month_10": {
+          "n": 4773,
+          "mae": 358.53,
+          "mape_pct": 18.601,
+          "rmse": 481.75
+        }
+      },
+      "Stage 1: quote-free LightGBM": {
+        "all_rows": {
+          "n": 9523,
+          "mae": 98.4,
+          "mape_pct": 4.334,
+          "rmse": 630.66
+        },
+        "clean_rows": {
+          "n": 9379,
+          "mae": 42.39,
+          "mape_pct": 1.82,
+          "rmse": 62.56
+        },
+        "clean_month_09": {
+          "n": 4606,
+          "mae": 44.43,
+          "mape_pct": 1.88,
+          "rmse": 67.4
+        },
+        "clean_month_10": {
+          "n": 4773,
+          "mae": 40.41,
+          "mape_pct": 1.762,
+          "rmse": 57.51
+        }
+      },
+      "Final: two-stage model": {
+        "all_rows": {
+          "n": 9523,
+          "mae": 79.31,
+          "mape_pct": 3.503,
+          "rmse": 627.04
+        },
+        "clean_rows": {
+          "n": 9379,
+          "mae": 23.06,
+          "mape_pct": 0.96,
+          "rmse": 35.08
+        },
+        "clean_month_09": {
+          "n": 4606,
+          "mae": 18.61,
+          "mape_pct": 0.756,
+          "rmse": 27.48
+        },
+        "clean_month_10": {
+          "n": 4773,
+          "mae": 27.35,
+          "mape_pct": 1.157,
+          "rmse": 41.1
+        }
+      }
+    },
+    "chart_method_check_dry_van": {
+      "quote_free": {
+        "n": 5275,
+        "mae": 36.44,
+        "mape_pct": 1.662,
+        "rmse": 51.85
+      },
+      "quote_free_x_daily_level": {
+        "n": 5275,
+        "mae": 34.94,
+        "mape_pct": 1.577,
+        "rmse": 51.11
+      }
+    },
+    "seconds": 38
+  },
+  "rolling_backtest": {
+    "2025-07": {
+      "train_window": "2025-01-01 to 2025-06-30",
+      "test_window": "2025-07-01 to 2025-07-31",
+      "test_rows": 4912,
+      "label_errors_in_test": 65,
+      "novel_regime_rows": 0,
+      "model_info": {
+        "train_rows": 28806,
+        "outliers_removed": 400,
+        "outlier_share": 0.0139,
+        "sigma1": 0.0471,
+        "trees": {
+          "outlier_model": 183,
+          "stage1": 838,
+          "stage2": 50
+        }
+      },
+      "models": {
+        "Baseline A: lane x equipment median rate/mile": {
+          "all_rows": {
+            "n": 4912,
+            "mae": 180.94,
+            "mape_pct": 7.326,
+            "rmse": 752.17
+          },
+          "clean_rows": {
+            "n": 4847,
+            "mae": 128.02,
+            "mape_pct": 5.306,
+            "rmse": 415.6
+          },
+          "clean_month_07": {
+            "n": 4847,
+            "mae": 128.02,
+            "mape_pct": 5.306,
+            "rmse": 415.6
+          }
+        },
+        "Baseline B: quote_signal x distance": {
+          "all_rows": {
+            "n": 4912,
+            "mae": 415.77,
+            "mape_pct": 20.678,
+            "rmse": 792.28
+          },
+          "clean_rows": {
+            "n": 4847,
+            "mae": 365.03,
+            "mape_pct": 18.965,
+            "rmse": 476.22
+          },
+          "clean_month_07": {
+            "n": 4847,
+            "mae": 365.03,
+            "mape_pct": 18.965,
+            "rmse": 476.22
+          }
+        },
+        "Stage 1: quote-free LightGBM": {
+          "all_rows": {
+            "n": 4912,
+            "mae": 119.11,
+            "mape_pct": 4.755,
+            "rmse": 632.79
+          },
+          "clean_rows": {
+            "n": 4847,
+            "mae": 65.3,
+            "mape_pct": 2.686,
+            "rmse": 90.7
+          },
+          "clean_month_07": {
+            "n": 4847,
+            "mae": 65.3,
+            "mape_pct": 2.686,
+            "rmse": 90.7
+          }
+        },
+        "Final: two-stage model": {
+          "all_rows": {
+            "n": 4912,
+            "mae": 81.8,
+            "mape_pct": 3.282,
+            "rmse": 625.02
+          },
+          "clean_rows": {
+            "n": 4847,
+            "mae": 27.51,
+            "mape_pct": 1.156,
+            "rmse": 40.69
+          },
+          "clean_month_07": {
+            "n": 4847,
+            "mae": 27.51,
+            "mape_pct": 1.156,
+            "rmse": 40.69
+          }
+        }
+      },
+      "chart_method_check_dry_van": {
+        "quote_free": {
+          "n": 2768,
+          "mae": 66.85,
+          "mape_pct": 2.845,
+          "rmse": 91.93
+        },
+        "quote_free_x_daily_level": {
+          "n": 2768,
+          "mae": 78.78,
+          "mape_pct": 3.388,
+          "rmse": 107.55
+        }
+      },
+      "seconds": 72
+    },
+    "2025-08": {
+      "train_window": "2025-01-01 to 2025-07-31",
+      "test_window": "2025-08-01 to 2025-08-31",
+      "test_rows": 4759,
+      "label_errors_in_test": 68,
+      "novel_regime_rows": 3554,
+      "model_info": {
+        "train_rows": 33718,
+        "outliers_removed": 465,
+        "outlier_share": 0.0138,
+        "sigma1": 0.0442,
+        "trees": {
+          "outlier_model": 205,
+          "stage1": 387,
+          "stage2": 657
+        }
+      },
+      "models": {
+        "Baseline A: lane x equipment median rate/mile": {
+          "all_rows": {
+            "n": 4759,
+            "mae": 161.27,
+            "mape_pct": 7.155,
+            "rmse": 691.21
+          },
+          "clean_rows": {
+            "n": 4691,
+            "mae": 112.36,
+            "mape_pct": 4.765,
+            "rmse": 324.74
+          },
+          "clean_month_08": {
+            "n": 4691,
+            "mae": 112.36,
+            "mape_pct": 4.765,
+            "rmse": 324.74
+          }
+        },
+        "Baseline B: quote_signal x distance": {
+          "all_rows": {
+            "n": 4759,
+            "mae": 317.26,
+            "mape_pct": 14.743,
+            "rmse": 712.25
+          },
+          "clean_rows": {
+            "n": 4691,
+            "mae": 271.29,
+            "mape_pct": 12.653,
+            "rmse": 389.91
+          },
+          "clean_month_08": {
+            "n": 4691,
+            "mae": 271.29,
+            "mape_pct": 12.653,
+            "rmse": 389.91
+          }
+        },
+        "Stage 1: quote-free LightGBM": {
+          "all_rows": {
+            "n": 4759,
+            "mae": 91.32,
+            "mape_pct": 4.202,
+            "rmse": 613.45
+          },
+          "clean_rows": {
+            "n": 4691,
+            "mae": 41.26,
+            "mape_pct": 1.748,
+            "rmse": 60.31
+          },
+          "clean_month_08": {
+            "n": 4691,
+            "mae": 41.26,
+            "mape_pct": 1.748,
+            "rmse": 60.31
+          }
+        },
+        "Final: two-stage model": {
+          "all_rows": {
+            "n": 4759,
+            "mae": 109.77,
+            "mape_pct": 4.839,
+            "rmse": 615.1
+          },
+          "clean_rows": {
+            "n": 4691,
+            "mae": 60.02,
+            "mape_pct": 2.387,
+            "rmse": 90.63
+          },
+          "clean_month_08": {
+            "n": 4691,
+            "mae": 60.02,
+            "mape_pct": 2.387,
+            "rmse": 90.63
+          }
+        }
+      },
+      "chart_method_check_dry_van": {
+        "quote_free": {
+          "n": 2660,
+          "mae": 36.64,
+          "mape_pct": 1.64,
+          "rmse": 53.58
+        },
+        "quote_free_x_daily_level": {
+          "n": 2660,
+          "mae": 34.35,
+          "mape_pct": 1.563,
+          "rmse": 49.94
+        }
+      },
+      "seconds": 71
+    },
+    "2025-09": {
+      "train_window": "2025-01-01 to 2025-08-31",
+      "test_window": "2025-09-01 to 2025-09-30",
+      "test_rows": 4670,
+      "label_errors_in_test": 64,
+      "novel_regime_rows": 0,
+      "model_info": {
+        "train_rows": 38477,
+        "outliers_removed": 533,
+        "outlier_share": 0.0139,
+        "sigma1": 0.041,
+        "trees": {
+          "outlier_model": 221,
+          "stage1": 468,
+          "stage2": 50
+        }
+      },
+      "models": {
+        "Baseline A: lane x equipment median rate/mile": {
+          "all_rows": {
+            "n": 4670,
+            "mae": 148.51,
+            "mape_pct": 6.178,
+            "rmse": 653.8
+          },
+          "clean_rows": {
+            "n": 4606,
+            "mae": 97.65,
+            "mape_pct": 4.144,
+            "rmse": 231.26
+          },
+          "clean_month_09": {
+            "n": 4606,
+            "mae": 97.65,
+            "mape_pct": 4.144,
+            "rmse": 231.26
+          }
+        },
+        "Baseline B: quote_signal x distance": {
+          "all_rows": {
+            "n": 4670,
+            "mae": 71.75,
+            "mape_pct": 2.879,
+            "rmse": 609.41
+          },
+          "clean_rows": {
+            "n": 4606,
+            "mae": 20.18,
+            "mape_pct": 0.814,
+            "rmse": 29.91
+          },
+          "clean_month_09": {
+            "n": 4606,
+            "mae": 20.18,
+            "mape_pct": 0.814,
+            "rmse": 29.91
+          }
+        },
+        "Stage 1: quote-free LightGBM": {
+          "all_rows": {
+            "n": 4670,
+            "mae": 95.7,
+            "mape_pct": 3.933,
+            "rmse": 612.89
+          },
+          "clean_rows": {
+            "n": 4606,
+            "mae": 44.43,
+            "mape_pct": 1.88,
+            "rmse": 67.4
+          },
+          "clean_month_09": {
+            "n": 4606,
+            "mae": 44.43,
+            "mape_pct": 1.88,
+            "rmse": 67.4
+          }
+        },
+        "Final: two-stage model": {
+          "all_rows": {
+            "n": 4670,
+            "mae": 70.2,
+            "mape_pct": 2.823,
+            "rmse": 609.23
+          },
+          "clean_rows": {
+            "n": 4606,
+            "mae": 18.61,
+            "mape_pct": 0.756,
+            "rmse": 27.48
+          },
+          "clean_month_09": {
+            "n": 4606,
+            "mae": 18.61,
+            "mape_pct": 0.756,
+            "rmse": 27.48
+          }
+        }
+      },
+      "chart_method_check_dry_van": {
+        "quote_free": {
+          "n": 2574,
+          "mae": 34.01,
+          "mape_pct": 1.504,
+          "rmse": 49.4
+        },
+        "quote_free_x_daily_level": {
+          "n": 2574,
+          "mae": 32.19,
+          "mape_pct": 1.418,
+          "rmse": 47.27
+        }
+      },
+      "seconds": 41
+    },
+    "2025-10": {
+      "train_window": "2025-01-01 to 2025-09-30",
+      "test_window": "2025-10-01 to 2025-10-31",
+      "test_rows": 4853,
+      "label_errors_in_test": 80,
+      "novel_regime_rows": 0,
+      "model_info": {
+        "train_rows": 43147,
+        "outliers_removed": 597,
+        "outlier_share": 0.0138,
+        "sigma1": 0.0383,
+        "trees": {
+          "outlier_model": 267,
+          "stage1": 509,
+          "stage2": 434
+        }
+      },
+      "models": {
+        "Baseline A: lane x equipment median rate/mile": {
+          "all_rows": {
+            "n": 4853,
+            "mae": 151.91,
+            "mape_pct": 6.981,
+            "rmse": 689.84
+          },
+          "clean_rows": {
+            "n": 4773,
+            "mae": 91.48,
+            "mape_pct": 4.035,
+            "rmse": 214.57
+          },
+          "clean_month_10": {
+            "n": 4773,
+            "mae": 91.48,
+            "mape_pct": 4.035,
+            "rmse": 214.57
+          }
+        },
+        "Baseline B: quote_signal x distance": {
+          "all_rows": {
+            "n": 4853,
+            "mae": 413.72,
+            "mape_pct": 20.994,
+            "rmse": 798.02
+          },
+          "clean_rows": {
+            "n": 4773,
+            "mae": 358.53,
+            "mape_pct": 18.601,
+            "rmse": 481.75
+          },
+          "clean_month_10": {
+            "n": 4773,
+            "mae": 358.53,
+            "mape_pct": 18.601,
+            "rmse": 481.75
+          }
+        },
+        "Stage 1: quote-free LightGBM": {
+          "all_rows": {
+            "n": 4853,
+            "mae": 100.04,
+            "mape_pct": 4.686,
+            "rmse": 647.36
+          },
+          "clean_rows": {
+            "n": 4773,
+            "mae": 39.42,
+            "mape_pct": 1.723,
+            "rmse": 56.23
+          },
+          "clean_month_10": {
+            "n": 4773,
+            "mae": 39.42,
+            "mape_pct": 1.723,
+            "rmse": 56.23
+          }
+        },
+        "Final: two-stage model": {
+          "all_rows": {
+            "n": 4853,
+            "mae": 86.88,
+            "mape_pct": 4.098,
+            "rmse": 643.59
+          },
+          "clean_rows": {
+            "n": 4773,
+            "mae": 26.12,
+            "mape_pct": 1.089,
+            "rmse": 39.15
+          },
+          "clean_month_10": {
+            "n": 4773,
+            "mae": 26.12,
+            "mape_pct": 1.089,
+            "rmse": 39.15
+          }
+        }
+      },
+      "chart_method_check_dry_van": {
+        "quote_free": {
+          "n": 2701,
+          "mae": 37.89,
+          "mape_pct": 1.776,
+          "rmse": 52.96
+        },
+        "quote_free_x_daily_level": {
+          "n": 2701,
+          "mae": 37.8,
+          "mape_pct": 1.739,
+          "rmse": 55.73
+        }
+      },
+      "seconds": 53
+    }
+  },
+  "final_model": {
+    "train_rows": 48000,
+    "outliers_removed": 677,
+    "outlier_share": 0.0141,
+    "sigma1": 0.0357,
+    "trees": {
+      "outlier_model": 269,
+      "stage1": 522,
+      "stage2": 599
+    }
+  },
+  "validation_novel_regime_rows": 0,
+  "validation_quote_spread_by_month": {
+    "11": 0.2165,
+    "12": 0.2053
+  }
+}

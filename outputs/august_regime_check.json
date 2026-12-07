@@ -1,0 +1,44 @@
+{
+  "test Aug 1-15": {
+    "novel_regime_rows": 0,
+    "quote_x_distance": {
+      "n": 2279,
+      "mae": 272.57,
+      "mape_pct": 12.856,
+      "rmse": 390.05
+    },
+    "stage1": {
+      "n": 2279,
+      "mae": 38.9,
+      "mape_pct": 1.67,
+      "rmse": 56.78
+    },
+    "final": {
+      "n": 2279,
+      "mae": 38.38,
+      "mape_pct": 1.614,
+      "rmse": 60.53
+    }
+  },
+  "test Aug 16-31": {
+    "novel_regime_rows": 0,
+    "quote_x_distance": {
+      "n": 2412,
+      "mae": 270.08,
+      "mape_pct": 12.462,
+      "rmse": 389.78
+    },
+    "stage1": {
+      "n": 2412,
+      "mae": 41.81,
+      "mape_pct": 1.762,
+      "rmse": 59.53
+    },
+    "final": {
+      "n": 2412,
+      "mae": 33.46,
+      "mape_pct": 1.456,
+      "rmse": 47.47
+    }
+  }
+}

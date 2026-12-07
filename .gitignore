@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# Spotter's assessment data is not redistributed: place the files in data/ (see data/README.md)
+data/*.csv
+outputs/train_log.txt

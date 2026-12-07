@@ -1,0 +1,99 @@
+{
+  "quote_regimes_by_month": {
+    "1": {
+      "flatbed_bias_vs_dry_van_pct": 1.1,
+      "reefer_bias_vs_dry_van_pct": 0.6,
+      "quote_spread_pct": 5.4
+    },
+    "2": {
+      "flatbed_bias_vs_dry_van_pct": 0.7,
+      "reefer_bias_vs_dry_van_pct": 0.6,
+      "quote_spread_pct": 5.0
+    },
+    "3": {
+      "flatbed_bias_vs_dry_van_pct": 1.0,
+      "reefer_bias_vs_dry_van_pct": 0.5,
+      "quote_spread_pct": 3.9
+    },
+    "4": {
+      "flatbed_bias_vs_dry_van_pct": -14.6,
+      "reefer_bias_vs_dry_van_pct": -26.2,
+      "quote_spread_pct": 27.7
+    },
+    "5": {
+      "flatbed_bias_vs_dry_van_pct": -16.3,
+      "reefer_bias_vs_dry_van_pct": -26.7,
+      "quote_spread_pct": 28.0
+    },
+    "6": {
+      "flatbed_bias_vs_dry_van_pct": -0.2,
+      "reefer_bias_vs_dry_van_pct": -0.5,
+      "quote_spread_pct": 5.3
+    },
+    "7": {
+      "flatbed_bias_vs_dry_van_pct": -18.7,
+      "reefer_bias_vs_dry_van_pct": -26.2,
+      "quote_spread_pct": 29.2
+    },
+    "8": {
+      "flatbed_bias_vs_dry_van_pct": -8.0,
+      "reefer_bias_vs_dry_van_pct": -12.1,
+      "quote_spread_pct": 21.0
+    },
+    "9": {
+      "flatbed_bias_vs_dry_van_pct": 0.7,
+      "reefer_bias_vs_dry_van_pct": 0.5,
+      "quote_spread_pct": 4.0
+    },
+    "10": {
+      "flatbed_bias_vs_dry_van_pct": -16.0,
+      "reefer_bias_vs_dry_van_pct": -23.6,
+      "quote_spread_pct": 28.9
+    },
+    "11": {
+      "flatbed_bias_vs_dry_van_pct": -6.8,
+      "reefer_bias_vs_dry_van_pct": -11.3,
+      "quote_spread_pct": 20.3
+    },
+    "12": {
+      "flatbed_bias_vs_dry_van_pct": -8.6,
+      "reefer_bias_vs_dry_van_pct": -11.9,
+      "quote_spread_pct": 19.4
+    }
+  },
+  "train_rows": 48000,
+  "validation_rows": 12000,
+  "train_dates": "2025-01-01 to 2025-10-31",
+  "validation_dates": "2025-11-01 to 2025-12-31",
+  "negative_weight_train": 292,
+  "negative_weight_validation": 145,
+  "missing_weight_train": 300,
+  "missing_weight_validation": 165,
+  "missing_market_index_train": 374,
+  "missing_market_index_validation": 249,
+  "duplicate_loads": 0,
+  "suspect_labels_vs_lane_median": 628,
+  "rate_per_mile_p1_p50_p99": [
+    1.67,
+    2.15,
+    3.18
+  ],
+  "rate_per_mile_min_max": [
+    0.33,
+    14.13
+  ],
+  "cities": 64,
+  "lanes": 4014,
+  "validation_loads_on_unseen_lanes": 1461,
+  "quote_within_5pct_share_exact_months": 0.999,
+  "quote_within_5pct_share_noisy_months": 0.186,
+  "weekday_effect_pct": {
+    "Mon": -0.76,
+    "Tue": -0.17,
+    "Wed": 0.47,
+    "Thu": 0.79,
+    "Fri": 0.38,
+    "Sat": -0.37,
+    "Sun": -0.92
+  }
+}

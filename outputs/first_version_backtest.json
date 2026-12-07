@@ -1,0 +1,7 @@
+{
+  "note": "Rolling backtest of the first stage-2 design (LightGBM predicting the correction to the quote from day-level quote-spread features, no precision weight, no guard). MAPE on clean loads. Replaced after August exposed the failure on an unseen quote regime.",
+  "2025-07": {"stage1_mape_pct": 2.69, "first_version_final_mape_pct": 1.98},
+  "2025-08": {"stage1_mape_pct": 1.75, "first_version_final_mape_pct": 4.66},
+  "2025-09": {"stage1_mape_pct": 1.88, "first_version_final_mape_pct": 0.77},
+  "2025-10": {"stage1_mape_pct": 1.72, "first_version_final_mape_pct": 1.14}
+}
