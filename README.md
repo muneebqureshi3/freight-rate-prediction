@@ -21,7 +21,7 @@ Rolling backtest, MAPE on clean loads (each month predicted by a model trained o
 python -m venv .venv
 .venv\Scripts\activate            # Windows (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
-# put Spotter's four CSV files in data/ (names in data/README.md)
+# put Spotter's four CSV files in data/ (names in data/README.md) and Spotter's score.py in this folder
 
 python eda.py                      # exploration figures, data-quality counts, quote regimes by month
 python train.py                    # holdout validation, final model, submission files (about 2 minutes)
@@ -59,7 +59,7 @@ train.py               validation, rolling backtest, final training, submission 
 august_check.py        regime check on half of August
 eda.py                 exploration figures, data-quality counts, quote regimes by month
 make_report.py         PDF report
-score.py               Spotter's scorer (unchanged)
+score.py               Spotter's scorer, not redistributed here: copy it in to re-run
 outputs/               metrics.json, data_quality.json, quote regimes, August check, December chart components
 report/                Freight_Rate_Report.pdf and figures
 scorer_results/        candidate_december.png from score.py
