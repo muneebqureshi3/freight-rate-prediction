@@ -2,7 +2,7 @@
 
 Predicts the posted rate of truck loads for the Spotter Machine Learning Engineer assessment.
 
-**Result.** On an out-of-time holdout (train Jan to Aug 2025, test Sep to Oct 2025), the final model is off by **$23.1 per load (0.96%)** on clean test loads. For comparison, quote_signal x distance is off by $192.4 (9.87%) and a lane-median baseline by $96.8 (4.17%). The full write-up is in [`report/Freight_Rate_Report.pdf`](report/Freight_Rate_Report.pdf).
+**Result.** On an out-of-time holdout (train Jan to Aug 2025, test Sep to Oct 2025), the final model is off by **$23.1 per load (0.96%)** on clean test loads. For comparison, quote_signal x distance is off by $192.4 (9.87%) and a lane-median baseline by $96.8 (4.17%). The full write-up is in [`report/Freight_Rate_Report.pdf`](report/Freight_Rate_Report.pdf). A short walkthrough of the findings, data-quality fixes, model choice, validation and key code is in [`WALKTHROUGH.md`](WALKTHROUGH.md).
 
 | Model (holdout Sep to Oct) | MAE, all loads | MAE, clean loads | MAPE, clean loads |
 |---|---|---|---|
