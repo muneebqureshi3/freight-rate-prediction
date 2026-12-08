@@ -74,7 +74,8 @@ def main() -> None:
     bt = m.get("rolling_backtest", {})
 
     story = [Paragraph("Freight Rate Prediction: Approach and Validation", TITLE),
-             Paragraph("Muneeb Ur Rehman &nbsp;|&nbsp; Machine Learning Engineer assessment, Spotter &nbsp;|&nbsp; December 2026", SUB)]
+             Paragraph("Muneeb Ur Rehman &nbsp;|&nbsp; Machine Learning Engineer assessment, Spotter &nbsp;|&nbsp; December 2026", SUB),
+             Paragraph('Code: <link href="https://github.com/muneebqureshi3/freight-rate-prediction" color="blue">github.com/muneebqureshi3/freight-rate-prediction</link>', SUB)]
 
     # ---------------------------------------------------------------- summary
     story.append(Paragraph("Summary", H2))
